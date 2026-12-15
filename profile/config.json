@@ -7,8 +7,8 @@
   "about": [
     { "message": "solving cycle-accurate RTL problems on Logicode and HDLBits", "when": "today" },
     { "message": "learning FSMs, resets and testbenches in Vivado", "when": "this week" },
-    { "message": "PCB design and layout intern at Space Electronics Company", "when": "Jan 2026" },
-    { "message": "started B.Tech in ICT at Pandit Deendayal Energy University", "when": "2024" }
+    { "message": "PCB design and layout intern at Space Electronics Company", "when": "Jan 2025" },
+    { "message": "started B.Tech in ICT at Pandit Deendayal Energy University", "when": "2025" }
   ],
   "stack": [
     { "name": "Verilog", "fallback": "chip" },
@@ -36,10 +36,10 @@
     { "name": "rtl-journal", "url": "https://github.com/Mihir-upadhyay/rtl-journal", "description": "Daily HDLBits and Logicode solutions, with a stats card that rebuilds itself.", "language": "Python", "tags": ["Verilog", "HDLBits", "Actions"] }
   ],
   "links": [
-    { "label": "Instagram", "slug": "instagram", "fallback": "user", "url": "https://instagram.com/YOUR_HANDLE" },
+    { "label": "Instagram", "slug": "instagram", "fallback": "user", "url": "https://instagram.com/mihir_upadhyay_" },
     { "label": "GitHub", "slug": "github", "fallback": "code", "url": "https://github.com/Mihir-upadhyay" },
-    { "label": "LinkedIn", "slug": "linkedin", "fallback": "linkedin", "url": "https://linkedin.com/in/YOUR_LINK" },
-    { "label": "Email", "slug": "gmail", "fallback": "mail", "url": "mailto:YOUR_EMAIL" }
+    { "label": "LinkedIn", "slug": "linkedin", "fallback": "linkedin", "url": "https://www.linkedin.com/in/mihir-upadhyay-0209962a1/" },
+    { "label": "Email", "slug": "gmail", "fallback": "mail", "url": "mailto:mihirupadhyay7788@gmail.com" }
   ],
   "practiceRepo": "rtl-journal"
 }
