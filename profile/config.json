@@ -1,0 +1,45 @@
+{
+  "username": "Mihir-upadhyay",
+  "name": "MIHIR",
+  "role": "B.Tech ICT student building RTL, FPGA, embedded and RF hardware",
+  "location": "PDEU, India",
+  "photo": "profile/photo.jpg",
+  "about": [
+    { "message": "solving cycle-accurate RTL problems on Logicode and HDLBits", "when": "today" },
+    { "message": "learning FSMs, resets and testbenches in Vivado", "when": "this week" },
+    { "message": "PCB design and layout intern at Space Electronics Company", "when": "Jan 2026" },
+    { "message": "started B.Tech in ICT at Pandit Deendayal Energy University", "when": "2024" }
+  ],
+  "stack": [
+    { "name": "Verilog", "fallback": "chip" },
+    { "name": "SystemVerilog", "fallback": "chip" },
+    { "name": "Vivado", "fallback": "chip" },
+    { "name": "Ansys HFSS", "slug": "ansys", "fallback": "wave" },
+    { "name": "EasyEDA", "fallback": "board" },
+    { "name": "Python", "slug": "python" },
+    { "name": "Java", "slug": "openjdk" },
+    { "name": "MySQL", "slug": "mysql" },
+    { "name": "Git", "slug": "git" },
+    { "name": "GitHub", "slug": "github" },
+    { "name": "Docker", "slug": "docker" },
+    { "name": "VS Code", "slug": "visualstudiocode", "fallback": "code" },
+    { "name": "Arduino", "slug": "arduino" },
+    { "name": "ESP32", "slug": "espressif" },
+    { "name": "Raspberry Pi", "slug": "raspberrypi" },
+    { "name": "Jetson", "slug": "nvidia" }
+  ],
+  "projectsSubtitle": "hardware and RTL work, one repo each",
+  "projects": [
+    { "name": "autonomous-hydroponics", "url": "https://github.com/Mihir-upadhyay/autonomous-hydroponics", "description": "Multi-tier automated grow rack with custom ESP32 PCBs, RS485 sensors, nutrient dosing and MQTT control.", "language": "C++", "tags": ["ESP32", "MQTT", "PCB"] },
+    { "name": "fpga-door-lock", "url": "https://github.com/Mihir-upadhyay/fpga-door-lock", "description": "Digital door lock state machine written in SystemVerilog and running on a Xilinx Artix-7 100T board.", "language": "SystemVerilog", "tags": ["FPGA", "FSM", "Vivado"] },
+    { "name": "quadruped-robot", "url": "https://github.com/Mihir-upadhyay/quadruped-robot", "description": "8-DOF ESP32 quadruped with custom gaits, ESP32-CAM vision, ESP-NOW joystick control and a 3D web dashboard.", "language": "C++", "tags": ["ESP32", "Robotics", "ESP-NOW"] },
+    { "name": "rtl-journal", "url": "https://github.com/Mihir-upadhyay/rtl-journal", "description": "Daily HDLBits and Logicode solutions, with a stats card that rebuilds itself.", "language": "Python", "tags": ["Verilog", "HDLBits", "Actions"] }
+  ],
+  "links": [
+    { "label": "Instagram", "slug": "instagram", "fallback": "user", "url": "https://instagram.com/YOUR_HANDLE" },
+    { "label": "GitHub", "slug": "github", "fallback": "code", "url": "https://github.com/Mihir-upadhyay" },
+    { "label": "LinkedIn", "slug": "linkedin", "fallback": "linkedin", "url": "https://linkedin.com/in/YOUR_LINK" },
+    { "label": "Email", "slug": "gmail", "fallback": "mail", "url": "mailto:YOUR_EMAIL" }
+  ],
+  "practiceRepo": "rtl-journal"
+}

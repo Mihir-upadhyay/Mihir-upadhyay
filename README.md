@@ -1,0 +1,25 @@
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img alt="MIHIR: B.Tech ICT student building RTL, FPGA, embedded and RF hardware. PDEU, India." src="profile/cards/header-light.svg" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img alt="git log of what I am working on, newest first: solving cycle-accurate RTL problems on Logicode and HDLBits (today); learning FSMs, resets and testbenches in Vivado (this week); PCB design and layout intern at Space Electronics Company (Jan 2026); started B.Tech in ICT at Pandit Deendayal Energy University (2024)" src="profile/cards/about-light.svg" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img alt="Tech stack: Verilog, SystemVerilog, Vivado, Ansys HFSS, EasyEDA, Python, Java, MySQL, Git, GitHub, Docker, VS Code, Arduino, ESP32, Raspberry Pi, Jetson" src="profile/cards/stack-light.svg" width="100%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img alt="GitHub stats as towers of blocks: commits, pull requests, issues, stars and repositories" src="profile/cards/stats-light.svg" width="49%"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img alt="Most used languages, shown as a 10 by 10 grid where each square is 1 percent" src="profile/cards/languages-light.svg" width="49%"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img alt="Contribution graph for the last year with the longest streak highlighted, plus total contributions, current streak and longest streak" src="profile/cards/streak-light.svg" width="100%"></picture>
+
+<a href="https://github.com/Mihir-upadhyay/rtl-journal"><img alt="Daily RTL practice log: problems solved on HDLBits and Logicode, streaks and a heatmap" src="https://raw.githubusercontent.com/Mihir-upadhyay/rtl-journal/main/stats/progress.svg" width="100%"></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg"><img alt="Projects: hardware and RTL work, one repo each" src="profile/cards/projects-heading-light.svg" width="100%"></picture>
+
+<a href="https://github.com/Mihir-upadhyay/autonomous-hydroponics"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-0-dark.svg"><img alt="autonomous-hydroponics: Multi-tier automated grow rack with custom ESP32 PCBs, RS485 sensors, nutrient dosing and MQTT control. Language: C++. Tags: ESP32, MQTT, PCB." src="profile/cards/project-0-light.svg" width="49%"></picture></a> <a href="https://github.com/Mihir-upadhyay/fpga-door-lock"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img alt="fpga-door-lock: Digital door lock state machine written in SystemVerilog and running on a Xilinx Artix-7 100T board. Language: SystemVerilog. Tags: FPGA, FSM, Vivado." src="profile/cards/project-1-light.svg" width="49%"></picture></a>
+
+<a href="https://github.com/Mihir-upadhyay/quadruped-robot"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img alt="quadruped-robot: 8-DOF ESP32 quadruped with custom gaits, ESP32-CAM vision, ESP-NOW joystick control and a 3D web dashboard. Language: C++. Tags: ESP32, Robotics, ESP-NOW." src="profile/cards/project-2-light.svg" width="49%"></picture></a> <a href="https://github.com/Mihir-upadhyay/rtl-journal"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img alt="rtl-journal: Daily HDLBits and Logicode solutions, with a stats card that rebuilds itself. Language: Python. Tags: Verilog, HDLBits, Actions." src="profile/cards/project-3-light.svg" width="49%"></picture></a>
+
+<a href="https://instagram.com/YOUR_HANDLE"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-0-dark.svg"><img alt="Instagram" src="profile/cards/link-0-light.svg" width="23%"></picture></a> <a href="https://github.com/Mihir-upadhyay"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img alt="GitHub" src="profile/cards/link-1-light.svg" width="23%"></picture></a> <a href="https://linkedin.com/in/YOUR_LINK"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img alt="LinkedIn" src="profile/cards/link-2-light.svg" width="23%"></picture></a> <a href="mailto:YOUR_EMAIL"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img alt="Email" src="profile/cards/link-3-light.svg" width="23%"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img alt="git push origin main. Everything up-to-date." src="profile/cards/footer-light.svg" width="100%"></picture>
+
+</div>
