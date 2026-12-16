@@ -15,7 +15,12 @@ export function buildReadme(cfg, { mode = 'picture', src = (n, t) => `profile/ca
   out.push(img('streak', 'Contribution graph for the last year with the longest streak highlighted, plus total contributions, current streak and longest streak', '100%'));
   if (practice && cfg.practiceRepo) {
     const u = cfg.username, r = cfg.practiceRepo;
-    out.push(link(`https://github.com/${u}/${r}`, `<img alt="Daily RTL practice log: problems solved on HDLBits and Logicode, streaks and a heatmap" src="https://raw.githubusercontent.com/${u}/${r}/main/stats/progress.svg" width="100%">`));
+    const raw = t => `https://raw.githubusercontent.com/${u}/${r}/main/stats/progress-${t}.svg`;
+    const alt = 'Daily RTL practice log: problems solved on HDLBits and Logicode, streaks and a heatmap';
+    const inner = mode === 'picture'
+      ? `<picture><source media="(prefers-color-scheme: dark)" srcset="${raw('dark')}"><img alt="${alt}" src="${raw('light')}" width="100%"></picture>`
+      : `<img alt="${alt}" src="${raw(mode)}" width="100%">`;
+    out.push(link(`https://github.com/${u}/${r}`, inner));
   }
   out.push(img('projects-heading', 'Projects: ' + cfg.projectsSubtitle, '100%'));
   const pc = cfg.projects.map((p, i) => link(p.url, img(`project-${i}`, `${p.name}: ${p.description} Language: ${p.language}. Tags: ${p.tags.join(', ')}.`, '49%')));
