@@ -10,7 +10,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img alt="Contribution graph for the last year with the longest streak highlighted, plus total contributions, current streak and longest streak" src="profile/cards/streak-light.svg" width="100%"></picture>
 
-<a href="https://github.com/Mihir-upadhyay/rtl-journal"><img alt="Daily RTL practice log: problems solved on HDLBits and Logicode, streaks and a heatmap" src="https://raw.githubusercontent.com/Mihir-upadhyay/rtl-journal/main/stats/progress.svg" width="100%"></a>
+<a href="https://github.com/Mihir-upadhyay/rtl-journal"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mihir-upadhyay/rtl-journal/main/stats/progress-dark.svg"><img alt="Daily RTL practice log: problems solved on HDLBits and Logicode, streaks and a heatmap" src="https://raw.githubusercontent.com/Mihir-upadhyay/rtl-journal/main/stats/progress-light.svg" width="100%"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg"><img alt="Projects: hardware and RTL work, one repo each" src="profile/cards/projects-heading-light.svg" width="100%"></picture>
 
